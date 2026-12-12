@@ -12,6 +12,6 @@ I'm curious by nature, and when something catches my interest I go all in until 
 
 **Fun facts:**
 - I am originally from Trinidad and Tobago
-- I used to be national golfer
+- I used to be a junior national golfer
 - The cinema is my favorite place
 - Letterboxd and Beli are favorite apps 
